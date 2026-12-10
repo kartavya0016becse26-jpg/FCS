@@ -1,0 +1,1 @@
+Aim: To understand the basic concepts of cloud computing, including cloud service models (TaaS, PaaS, SaaS) and deployment models through hands-on activities.
